@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "title": "5\" & 7\" Handheld (2nd Gen)",
+      "version": "Version 2.48",
+      "updated_date": "(Updated 11)",
+      "download_url": "https://drive.google.com/uc?export=download&id=1cu33wiMPUfmh2a-RABnshMRHkkQPM9p6"
+    },
+    {
+      "title": "5\" HD Handheld (3rd Gen)",
+      "version": "Version 2.21",
+      "updated_date": "(Updated 11)",
+      "download_url": "https://drive.google.com/uc?export=download&id=1fVpk3lw-MIugLfbMOlLtpDUhk2AkA21L"
+    },
+    {
+      "title": "8\" HD Handheld (1st Gen)",
+      "version": "Version 1.33",
+      "updated_date": "(Updated 11)",
+      "download_url": "https://drive.google.com/uc?export=download&id=1Im--W7rWP1WvZzHM74p66C-VwCtKidDj"
+    }
+  ],
+  "meta": {
+    "status": 200
+  }
+}
